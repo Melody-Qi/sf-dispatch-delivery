@@ -30,10 +30,11 @@ the Spring Boot API, React frontend, API contract, and system-design notes.
 
 ## Contribution context
 
-This is a team project. My work included the multi-step ordering workflow,
-API integration, and backend support for route visualization and delivery-area
-validation. The shared API contract enabled frontend and mapping work to proceed
-in parallel. Other components were implemented collaboratively.
+This is a team project. I served as a frontend lead: I set up the application
+foundation and shared API contract, coordinated interface details with the
+backend team, and helped integrate the ordering and tracking flows. I also
+worked on route-map and tracking integration. The ordering wizard and other
+screens had separate owners; they were not all implemented by me.
 
 For local setup, use the instructions in `server/` and `web/`; external routing,
 mapping, and model services may require configuration before all features work.
